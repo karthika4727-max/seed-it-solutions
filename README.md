@@ -1,31 +1,47 @@
 # SEED-IT Problem Solving Portfolio
 
-Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seedit.site).
+Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seed-it.com).
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-1-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-4%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-2-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-2-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+
+## Progress by Level
+
+| Level / Track | Solved Problems | Categories Covered |
+| :--- | :---: | :--- |
+| **Level 1** | 4 | General, Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 3 solutions
+- **PYTHON3**: 1 solution
 
 ## Recent Activity
 
-| Date | Problem | Level | Category | Difficulty | Language | Solution |
+| Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
 | 2026-12-18 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
 | 2026-12-18 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.14-ascii-code-to-character) |
 | 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
-## Problem Index by Level
+## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (3 Problems)</b></summary>
+<summary><b>Level 1 (4 Problems)</b></summary>
 
-- [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
-- [Q0.14 — ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) `Easy` · python
-- [Q0.15 — Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) `Easy` · python
+#### General (2)
+
+- [Q0.14 - ASCII Code to Character](./Problems/Level-1/General/Q0.14-ascii-code-to-character) — `Easy` (python)
+- [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) — `Easy` (python)
+
+#### Math (2)
+
+- [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
+- [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3)
 
 </details>
 
+---
+*Maintained automatically by SEED-IT GitHub Sync.*
